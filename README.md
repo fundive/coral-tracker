@@ -2,7 +2,7 @@
 
 **Crowdsourced coral-health surveys on the CoralWatch Coral Health Chart, shared by every FunDive deployment.**
 
-Divers survey coral colonies against the published CoralWatch Coral Health Chart: per colony, growth form and the palest and darkest chart shade, with depth and water temperature recorded for every survey. Using the published chart keeps the records comparable with existing international volunteer data, and lets bleaching be read against the thermal history that produced it.
+Divers survey coral colonies against the published CoralWatch Coral Health Chart: per colony, growth form and the palest and darkest chart shade, with the depth and water temperature of the survey where the diver measured them. Using the published chart keeps the records comparable with existing international volunteer data, and lets bleaching be read against the thermal history that produced it.
 
 Coral Tracker is one of the crowdsourced ocean-data projects of
 [FunDive](https://github.com/fundive/fundive), the free, open-source,
@@ -28,9 +28,12 @@ project, `ocean-data`.
 
 ## Hosting
 
-The central database is run by the FunDive project. Its hosting costs are
-currently covered by [Fun Divers Taiwan](https://www.fundiverstw.com), the
-Taipei dive shop that field-tests FunDive.
+The central database will be run by the FunDive project, and
+[Fun Divers Taiwan](https://www.fundiverstw.com), the Taipei dive shop that
+field-tests FunDive, has agreed to cover its hosting costs. It does not exist
+yet. The hosting account is to be held by the project, with the shop as the
+paying party: paying for hosting does not make the shop the owner of the
+project or its data.
 
 ## License
 

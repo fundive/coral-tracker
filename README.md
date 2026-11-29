@@ -33,7 +33,7 @@ The central database will be run by the FunDive project, and
 field-tests FunDive, has agreed to cover its hosting costs. It does not exist
 yet. The hosting account is to be held by the project, with the shop as the
 paying party: paying for hosting does not make the shop the owner of the
-project or its data.
+project or its data, and it owns no copyright in either.
 
 ## License
 

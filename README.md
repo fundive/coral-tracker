@@ -1,0 +1,45 @@
+# FunDive Coral Tracker
+
+**Crowdsourced coral-health surveys on the CoralWatch Coral Health Chart, shared by every FunDive deployment.**
+
+Divers survey coral colonies against the published CoralWatch Coral Health Chart: per colony, growth form and the palest and darkest chart shade, with depth and water temperature recorded for every survey. Using the published chart keeps the records comparable with existing international volunteer data, and lets bleaching be read against the thermal history that produced it.
+
+Coral Tracker is one of the crowdsourced ocean-data projects of
+[FunDive](https://github.com/fundive/fundive), the free, open-source,
+self-hostable platform for running a dive center. Each shop hosts its own
+FunDive, with its own bookings and customer data. The ocean-data projects are
+different: each has one central database that every FunDive deployment reads
+from and contributes to, so observations from every participating shop add up
+to one shared record.
+
+## Status
+
+**Planning.** Coral Tracker works today, but inside FunDive: as the `coral_surveys` and `coral_survey_colonies` tables, and the `/coral` page, in each
+shop's own database. This repository is where it moves to. It will hold:
+
+- the schema and migrations for the central database;
+- the API that FunDive deployments submit to and read from;
+- moderation, so every record is reviewed before it is published;
+- open-data exports of the approved, de-identified record.
+
+A shop switches it on or off in its `fundive.config.ts`. The dive-site and
+species catalogs that the ocean-data projects share live in a separate small
+project, `ocean-data`.
+
+## Hosting
+
+The central database is run by the FunDive project. Its hosting costs are
+currently covered by [Fun Divers Taiwan](https://www.fundiverstw.com), the
+Taipei dive shop that field-tests FunDive.
+
+## License
+
+Copyright (C) 2026 Eric Odle and FunDive contributors
+
+The code is free software under the **GNU Affero General Public License,
+version 3 or later** (`AGPL-3.0-or-later`); see [LICENSE](LICENSE). The license
+for the published data is still to be decided.
+
+Contributions are welcome. Commits are signed off under the
+[Developer Certificate of Origin](https://developercertificate.org/)
+(`git commit -s`), as in the main FunDive repository.

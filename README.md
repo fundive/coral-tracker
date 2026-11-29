@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-on-dark.svg">
+  <img src="assets/logo-on-light.svg" alt="FunDive Coral Tracker" width="560">
+</picture>
+
 # FunDive Coral Tracker
 
 **Crowdsourced coral-health surveys on the CoralWatch Coral Health Chart, shared by every FunDive deployment.**

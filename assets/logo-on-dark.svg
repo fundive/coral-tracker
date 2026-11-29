@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1068 260" width="1068" height="260" role="img" aria-label="FunDive Coral Tracker — coral health">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#89c2d9"/>
+      <stop offset="0.5" stop-color="#2a6f97"/>
+      <stop offset="1" stop-color="#013a63"/>
+    </linearGradient>
+    <clipPath id="frameClip"><rect x="20" y="64" width="200" height="112" rx="44"/></clipPath>
+    <style>
+      .brand { font: 800 40px "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -1px; }
+      .word { font: 800 76px "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -2px; }
+      .kick { font: 700 18px "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 5px; }
+    </style>
+  </defs>
+  <g transform="translate(14,20) scale(0.86)">
+    <rect x="2" y="104" width="26" height="34" rx="8" fill="#cbd5e1"/>
+    <rect x="212" y="104" width="26" height="34" rx="8" fill="#cbd5e1"/>
+    <g clip-path="url(#frameClip)">
+      <rect x="20" y="64" width="200" height="112" fill="#ffffff"/>
+      <line x1="0" y1="44" x2="240" y2="196" stroke="#e63329" stroke-width="52"/>
+    </g>
+    <rect x="20" y="64" width="200" height="112" rx="44" fill="none" stroke="#0b1324" stroke-width="12"/>
+    <rect x="44" y="102" width="66" height="62" rx="20" fill="url(#glass)" stroke="#0b1324" stroke-width="8"/>
+    <rect x="130" y="102" width="66" height="62" rx="20" fill="url(#glass)" stroke="#0b1324" stroke-width="8"/>
+    <ellipse cx="64" cy="120" rx="12" ry="7" fill="#ffffff" opacity="0.5"/>
+    <ellipse cx="150" cy="120" rx="12" ry="7" fill="#ffffff" opacity="0.5"/>
+    <circle cx="204" cy="58" r="10" fill="#89c2d9"/>
+    <circle cx="224" cy="36" r="6" fill="#a9d6e5"/>
+  </g>
+  <circle cx="300" cy="130" r="60" fill="#d1495b"/>
+  <g transform="translate(254,84) scale(3.83)" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M12 21v-7"/><path d="M12 16l-3-3"/><path d="M9 13V9"/><path d="M9 13l-2.5-2"/><path d="M12 15l3.5-3.5"/><path d="M15.5 11.5V7.5"/><path d="M15.5 11.5l2 1.5"/><circle cx="9" cy="8" r="1.1" fill="#fff" stroke="none"/><circle cx="15.5" cy="6.5" r="1.1" fill="#fff" stroke="none"/><circle cx="12" cy="12.5" r="1.1" fill="#fff" stroke="none"/></g>
+  <text x="384" y="92" class="brand"><tspan fill="#ffffff">Fun</tspan><tspan fill="#7dd3fc">Dive</tspan></text>
+  <text x="380" y="168" class="word" fill="#ffffff">Coral Tracker</text>
+  <rect x="384" y="188" width="34" height="8" rx="2" fill="#d1495b"/>
+  <text x="428" y="200" class="kick" fill="#9fd3e8">CORAL HEALTH</text>
+</svg>

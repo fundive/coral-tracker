@@ -31,6 +31,12 @@ A shop switches it on or off in its `fundive.config.ts`. The dive-site and
 species catalogs that the ocean-data projects share live in a separate small
 project, `ocean-data`.
 
+## Documentation
+
+- [docs/data-model.md](docs/data-model.md): what Coral Tracker records today, as built inside FunDive
+- [docs/roadmap.md](docs/roadmap.md): the move to this repository's central database, and the open design questions
+- [CONTRIBUTING.md](CONTRIBUTING.md): license, sign-off, and where changes go today
+
 ## Hosting
 
 The central database will be run by the FunDive project, and

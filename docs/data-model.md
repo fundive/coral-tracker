@@ -77,5 +77,5 @@ same numbers.
 
 A shop includes the Coral Tracker with `features.coralTracker` in its
 `fundive.config.ts` (on unless set to `false`). The flag and the rename from
-"coral surveys" are on FunDive branch `modular-ocean-features`
-([pull request #1](https://github.com/fundive/fundive/pull/1)), not yet merged.
+"coral surveys" are in FunDive versions after v0.2.1
+([pull request #1](https://github.com/fundive/fundive/pull/1)).
